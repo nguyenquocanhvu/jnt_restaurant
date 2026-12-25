@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:,">
+    <title>Đơn gọi món | JN&amp;T Restaurant</title>
+    
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar" role="navigation" aria-label="Thanh điều hướng chính">
+        <div class="logo">
+            <img src="assets/brand/logo.png" alt="" />
+            <div class="brand-name"><span>JN&amp;T</span><tt>Restaurant</tt></div>
+        </div>
+        
+        <a href="index.html#menu">Thêm món</a>
+    </nav>
+<main class="wrap"><h2>Đơn gọi món của bạn</h2><p id="tableInfo"></p>
+<div id="empty" hidden><p>Đơn chưa sẵn sàng. Bạn cần chọn bàn và ít nhất một món.</p><a class="btn" href="index.html#menu">Về thực đơn</a></div>
+<div class="checkout" id="checkout" hidden>
+<div><section class="panel"><h2>Món đã chọn</h2><div id="items"></div></section>
+<section class="panel"><h2>Voucher</h2><div id="vouchers"></div><div class="code"><input class="field" id="code" placeholder="Nhập mã voucher" aria-label="Mã voucher"><button class="btn" type="button" id="apply">Áp dụng</button></div><p id="msg" role="status"></p></section></div>
+<form class="panel" id="orderForm"><h2>Tổng đơn</h2><input class="field" id="name" placeholder="Tên của bạn (không bắt buộc)" aria-label="Tên của bạn"><textarea class="field" id="note" placeholder="Ghi chú cho bếp: ít cay, không hành…" aria-label="Ghi chú cho bếp"></textarea>
+<div class="line"><span>Tạm tính</span><span id="sub"></span></div><div class="line"><span>Giảm giá</span><span id="off"></span></div><div class="line sum"><span>Thanh toán</span><span id="total"></span></div>
+<p><button class="checkout-btn">Xác nhận gọi món</button></p></form></div>
+<section class="panel" id="done" hidden></section></main>
+<footer id="contact"><div class="wrap"><div><h2>JN&amp;T Restaurant</h2><p>Xuân Lộc, Đồng Nai, Việt Nam<br><a href="tel:+84564282909">+84 56 428 2909</a><br>suport.jandtsh.box@gmail.com<br><a href="https://www.google.com/maps/search/?api=1&query=Xu%C3%A2n+L%E1%BB%99c+%C4%90%E1%BB%93ng+Nai" target="_blank" rel="noopener">Xem bản đồ khu vực</a></p><p>© 2024 by dev Vwu</p></div><img src="assets/qr/facebook-qr-card.png" alt="Mã QR Facebook"></div></footer>
+<script src="js/config.js"></script><script src="js/vouchers.js"></script><script src="js/receipt.js"></script><script src="js/order.js"></script>
+</body></html>

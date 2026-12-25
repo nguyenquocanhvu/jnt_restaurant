@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:,">
+    <title>Thực đơn Việt · JN&amp;T Restaurant</title>
+    
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar" role="navigation" aria-label="Thanh điều hướng chính">
+        <div class="logo">
+            <img src="assets/brand/logo.png" alt="" />
+            <div class="brand-name"><span>JN&amp;T</span><tt>Restaurant</tt></div>
+        </div>
+        <div class="nav-links"><a href="#founder">Người sáng lập</a><a href="#menu">Thực đơn</a><a href="#booking">Đặt bàn</a></div>
+        <div class="nav-actions">
+            <button id="themeToggle" aria-label="Chuyển đổi chế độ sáng/tối" title="Đổi màu nền">
+                🌙
+            </button>
+            <button id="cartToggle" aria-label="Mở giỏ hàng" title="Giỏ hàng">
+                🛒
+                <span class="cart-badge" id="cartBadge">0</span>
+            </button>
+        </div>
+    </nav>
+<header class="hero"><div class="hero-content"><h1>Hương vị thân quen, trải nghiệm đáng nhớ.</h1><p>Nguyên liệu tươi ngon, món Việt đậm đà, nấu bằng sự tận tâm tại Xuân Lộc, Đồng Nai.</p><a class="hero-cta" href="#menu">Xem thực đơn</a></div><img src="assets/gallery/hero.jpg" alt="Món gỏi hải sản"></header>
+<div class="table-bar"><span id="tableInfo">Bạn đang xem thực đơn.</span><button class="ghost" id="startOrder">Gọi món tại bàn</button></div>
+<main>
+<section class="wrap founder" id="founder"><figure><img src="assets/people/founder-nqav.webp" alt="Chân dung nét vẽ của NQAV"><figcaption>NQAV</figcaption></figure>
+<div><h2>Người sáng lập trang web</h2><p>Xin chào, mình là <b>NQAV</b>, người xây dựng trang web JN&amp;T Restaurant.</p><p>Mình muốn thực khách xem món, chọn món và đặt bàn thật dễ dàng, dù dùng điện thoại hay máy tính.</p></div></section>
+<section class="wrap" id="menu" aria-label="Thực đơn nhà hàng">
+            <h2>Thực đơn của chúng tôi</h2>
+        <!-- ===== TOOLBAR ===== -->
+        <div class="toolbar">
+            <div class="search-wrap">
+                <span class="icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Tìm món ăn..." aria-label="Tìm kiếm món ăn" />
+            </div>
+            <div class="filter-tabs" id="filterTabs">
+                <button class="tab active" data-filter="all">Tất cả</button>
+                <button class="tab" data-filter="khai-vi">Khai vị</button>
+                <button class="tab" data-filter="an-kem">Ăn kèm</button>
+                <button class="tab" data-filter="mon-chinh">Món chính</button>
+                <button class="tab" data-filter="trang-mieng">Tráng miệng</button>
+                <button class="tab" data-filter="do-uong">Đồ uống</button>
+            </div>
+        </div>
+
+        <!-- ===== MENU DATA ===== -->
+        <!-- Khai vị -->
+        <div class="menu-section" data-category="khai-vi">
+            <div class="section-title"><span></span> Khai Vị <span></span></div>
+            <div class="menu-items">
+                <div class="menu-item" data-name="Súp Cua" data-category="khai-vi" data-price="89.000">
+                    <img src="assets/dishes/sup-cua.jpg" alt="Súp Cua" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Súp Cua</h3>
+                        <p>Nhẹ nhàng thanh mát, tôm tươi, bột năng.</p>
+                        <div class="price-tag">89.000 ₫</div>
+                        <button class="order-btn" data-dish="Súp Cua" data-price="89000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Gỏi Cuốn" data-category="khai-vi" data-price="75.000">
+                    <img src="assets/dishes/goi-cuon.jpg" alt="Gỏi Cuốn" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Gỏi Cuốn</h3>
+                        <p>Rau sống, tôm tươi, thịt heo, bún gói trong bánh tráng.</p>
+                        <div class="price-tag">75.000 ₫</div>
+                        <button class="order-btn" data-dish="Gỏi Cuốn" data-price="75000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Chả Ram Tôm Thịt" data-category="khai-vi" data-price="95.000">
+                    <img src="assets/dishes/cha-ram.jpg" alt="Chả Ram Tôm Thịt" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Chả Ram Tôm Thịt</h3>
+                        <p>Rau sống, tôm và thịt heo, vỏ bánh cuộn giòn.</p>
+                        <div class="price-tag">95.000 ₫</div>
+                        <button class="order-btn" data-dish="Chả Ram Tôm Thịt" data-price="95000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Ốc Bưu Nhồi Thịt" data-category="khai-vi" data-price="85.000">
+                    <img src="assets/dishes/oc-nhoi-thit.jpg" alt="Ốc Bưu Nhồi Thịt" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Ốc Bưu Nhồi Thịt</h3>
+                        <p>Ốc bưu đen, thịt heo, nước hầm thanh ngọt.</p>
+                        <div class="price-tag">85.000 ₫</div>
+                        <button class="order-btn" data-dish="Ốc Bưu Nhồi Thịt" data-price="85000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ăn kèm -->
+        <div class="menu-section" data-category="an-kem">
+            <div class="section-title"><span></span> Ăn Kèm <span></span></div>
+            <div class="menu-items">
+                <div class="menu-item" data-name="Salad Rong Nho" data-category="an-kem" data-price="69.000">
+                    <img src="assets/dishes/salad-rong-nho.jpg" alt="Salad Rong Nho" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Salad Rong Nho</h3>
+                        <p>Rong nho giòn mọng nước, sốt gia truyền đậm đà.</p>
+                        <div class="price-tag">69.000 ₫</div>
+                        <button class="order-btn" data-dish="Salad Rong Nho" data-price="69000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Mì Thả Lẩu" data-category="an-kem" data-price="45.000">
+                    <img src="assets/dishes/mi-tha-lau.jpg" alt="Mì Thả Lẩu" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Mì Thả Lẩu</h3>
+                        <p>Sợi mì nhỏ nhắn dai dai vàng vàng làm thủ công từ bột mì.</p>
+                        <div class="price-tag">45.000 ₫</div>
+                        <button class="order-btn" data-dish="Mì Thả Lẩu" data-price="45000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Bún Thả Lẩu" data-category="an-kem" data-price="40.000">
+                    <img src="assets/dishes/bun-tha-lau.jpg" alt="Bún Thả Lẩu" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Bún Thả Lẩu</h3>
+                        <p>Sợi bún trắng tinh dẻo dai làm thủ công từ bột gạo.</p>
+                        <div class="price-tag">40.000 ₫</div>
+                        <button class="order-btn" data-dish="Bún Thả Lẩu" data-price="40000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Thịt Bò Việt Áp Chảo" data-category="an-kem" data-price="120.000">
+                    <img src="assets/dishes/bo-ap-chao.jpg" alt="Thịt Bò Việt Áp Chảo" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Thịt Bò Việt Áp Chảo</h3>
+                        <p>Bò thơm ngon, sốt đậm vị Việt.</p>
+                        <div class="price-tag">120.000 ₫</div>
+                        <button class="order-btn" data-dish="Thịt Bò Việt Áp Chảo" data-price="120000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Món chính -->
+        <div class="menu-section" data-category="mon-chinh">
+            <div class="section-title"><span></span> Món Chính <span></span></div>
+            <div class="menu-items">
+                <div class="menu-item" data-name="Lẩu Thái Hải Sản" data-category="mon-chinh" data-price="350.000">
+                    <img src="assets/dishes/lau-thai.jpg" alt="Lẩu Thái Hải Sản" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Lẩu Thái Hải Sản</h3>
+                        <p>Lẩu Thái chua cay, nước dùng đậm đà từ xương hầm và gia vị Thái, ăn kèm hải sản tươi sống và rau nhúng.</p>
+                        <div class="price-tag">350.000 ₫</div>
+                        <button class="order-btn" data-dish="Lẩu Thái Hải Sản" data-price="350000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Lẩu Gà Lá É" data-category="mon-chinh" data-price="280.000">
+                    <img src="assets/dishes/lau-ga-la-e.jpg" alt="Lẩu Gà Lá É" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Lẩu Gà Lá É</h3>
+                        <p>Lẩu gà đặc trưng Phú Yên, nước dùng thanh ngọt kết hợp lá é thơm dịu, ăn kèm nấm và bún tươi.</p>
+                        <div class="price-tag">280.000 ₫</div>
+                        <button class="order-btn" data-dish="Lẩu Gà Lá É" data-price="280000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Lẩu Dê Tiềm Thuốc Bắc" data-category="mon-chinh" data-price="320.000">
+                    <img src="assets/dishes/lau-de-tiem.jpg" alt="Lẩu Dê Tiềm Thuốc Bắc" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Lẩu Dê Tiềm Thuốc Bắc</h3>
+                        <p>Lẩu dê thơm nồng vị thuốc Bắc, thịt dê mềm, nước dùng bổ dưỡng, ăn kèm rau cải xanh và mì.</p>
+                        <div class="price-tag">320.000 ₫</div>
+                        <button class="order-btn" data-dish="Lẩu Dê Tiềm Thuốc Bắc" data-price="320000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Lẩu Riêu Cua Đồng" data-category="mon-chinh" data-price="260.000">
+                    <img src="assets/dishes/lau-rieu-cua.jpg" alt="Lẩu Riêu Cua Đồng" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Lẩu Riêu Cua Đồng</h3>
+                        <p>Nước lẩu thơm lừng vị cua đồng, ăn kèm bún, đậu phụ chiên, thịt bò và rau nhúng.</p>
+                        <div class="price-tag">260.000 ₫</div>
+                        <button class="order-btn" data-dish="Lẩu Riêu Cua Đồng" data-price="260000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tráng miệng -->
+        <div class="menu-section" data-category="trang-mieng">
+            <div class="section-title"><span></span> Tráng Miệng <span></span></div>
+            <div class="menu-items">
+                <div class="menu-item" data-name="Chè Ba Màu" data-category="trang-mieng" data-price="55.000">
+                    <img src="assets/dishes/che-ba-mau.jpg" alt="Chè Ba Màu" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Chè Ba Màu</h3>
+                        <p>Chè ba lớp gồm đậu xanh, đậu đỏ và thạch rau câu, ăn kèm nước cốt dừa béo ngậy.</p>
+                        <div class="price-tag">55.000 ₫</div>
+                        <button class="order-btn" data-dish="Chè Ba Màu" data-price="55000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Kem Xôi Dừa" data-category="trang-mieng" data-price="65.000">
+                    <img src="assets/dishes/kem-xoi-dua.jpg" alt="Kem Xôi Dừa" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Kem Xôi Dừa</h3>
+                        <p>Kem vani ngọt mát, ăn cùng xôi nếp dẻo và cơm dừa bào sợi.</p>
+                        <div class="price-tag">65.000 ₫</div>
+                        <button class="order-btn" data-dish="Kem Xôi Dừa" data-price="65000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Thạch Trái Cây Nhiệt Đới" data-category="trang-mieng" data-price="50.000">
+                    <img src="assets/dishes/thach-trai-cay.jpg" alt="Thạch Trái Cây Nhiệt Đới" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Thạch Trái Cây Nhiệt Đới</h3>
+                        <p>Thạch rau câu mát lạnh, hòa lẫn các loại trái cây nhiệt đới tươi mát.</p>
+                        <div class="price-tag">50.000 ₫</div>
+                        <button class="order-btn" data-dish="Thạch Trái Cây Nhiệt Đới" data-price="50000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Kem Trái Cây Nhiệt Đới" data-category="trang-mieng" data-price="70.000">
+                    <img src="assets/dishes/kem-trai-cay.jpg" alt="Kem Trái Cây Nhiệt Đới" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Kem Trái Cây Nhiệt Đới</h3>
+                        <p>Kem kết hợp các loại trái cây ngon và chất lượng, được trang trí bằng lát trái cây tươi.</p>
+                        <div class="price-tag">70.000 ₫</div>
+                        <button class="order-btn" data-dish="Kem Trái Cây Nhiệt Đới" data-price="70000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Đồ uống -->
+        <div class="menu-section" data-category="do-uong">
+            <div class="section-title"><span></span> Đồ Uống <span></span></div>
+            <div class="menu-items">
+                <div class="menu-item" data-name="Các Loại Rượu" data-category="do-uong" data-price="150.000">
+                    <img src="assets/dishes/ruou.jpg" alt="Rượu" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Các Loại Rượu</h3>
+                        <p>Rượu mạnh, rượu trắng nhẹ, rượu vang cao cấp.</p>
+                        <div class="price-tag">150.000 ₫</div>
+                        <button class="order-btn" data-dish="Các Loại Rượu" data-price="150000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Các Loại Bia" data-category="do-uong" data-price="35.000">
+                    <img src="assets/dishes/bia.jpg" alt="Bia" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Các Loại Bia</h3>
+                        <p>Bia tươi, bia chai/bia lon (Saigon, Tiger, Heineken).</p>
+                        <div class="price-tag">35.000 ₫</div>
+                        <button class="order-btn" data-dish="Các Loại Bia" data-price="35000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Các Loại Trà" data-category="do-uong" data-price="25.000">
+                    <img src="assets/dishes/tra.jpg" alt="Trà" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Các Loại Trà</h3>
+                        <p>Trà chanh mật ong, trà trái cây, trà đá miễn phí.</p>
+                        <div class="price-tag">25.000 ₫</div>
+                        <button class="order-btn" data-dish="Các Loại Trà" data-price="25000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="menu-item" data-name="Các Loại Nước Có Gas" data-category="do-uong" data-price="30.000">
+                    <img src="assets/dishes/nuoc-co-ga.jpg" alt="Nước Có Gas" loading="lazy" />
+                    <div class="menu-item-details">
+                        <h3>Các Loại Nước Có Gas</h3>
+                        <p>Pepsi, Coca, 7Up, Mirinda (xanh, cam, xá xị), soda trái cây.</p>
+                        <div class="price-tag">30.000 ₫</div>
+                        <button class="order-btn" data-dish="Các Loại Nước Có Gas" data-price="30000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+<section class="wrap" aria-label="Hình ảnh"><h2>Góc bếp và bàn ăn</h2><div class="photos"><img src="assets/gallery/khong-gian.jpg" alt="Thực khách trong quán" loading="lazy"><img src="assets/gallery/thit-nuong.jpg" alt="Thịt xiên nướng" loading="lazy"><img src="assets/gallery/ca-chien.jpg" alt="Cá chiên" loading="lazy"></div></section>
+<section class="book" id="booking"><div class="wrap"><h2>Đặt bàn</h2><p>Điền thông tin, ứng dụng email của bạn sẽ mở sẵn thư để gửi cho quán.</p>
+<form id="bookForm"><input name="Họ tên" placeholder="Họ tên" aria-label="Họ tên" required><input name="Điện thoại" type="tel" placeholder="Số điện thoại" aria-label="Số điện thoại" required><input name="Thời gian" type="datetime-local" aria-label="Thời gian đến" required><input name="Số khách" type="number" min="1" placeholder="Số khách" aria-label="Số khách" required><textarea name="Ghi chú" placeholder="Ghi chú" aria-label="Ghi chú"></textarea><button class="btn">Soạn email đặt bàn</button></form></div></section>
+</main>
+
+    <!-- ===== SIDEBAR QR ===== -->
+    
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-top" id="backTop" aria-label="Lên đầu trang">↑</button>
+
+    <!-- ===== TOAST ===== -->
+    <div class="toast" id="toast"><span class="emoji">✅</span> Đã thêm vào giỏ</div>
+
+    <!-- ===== CART OVERLAY ===== -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h2>🛒 Giỏ hàng</h2>
+                <button class="close-btn" id="closeCart" aria-label="Đóng giỏ hàng">✕</button>
+            </div>
+            <div class="cart-list" id="cartList">
+                <div class="cart-empty">Chưa có món nào trong giỏ.</div>
+            </div>
+            <div class="cart-footer">
+                <div class="total">
+                    <span>Tổng cộng:</span>
+                    <span class="amount" id="cartTotal">0 ₫</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Tiến hành đặt hàng</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contact"><div class="wrap"><div><h2>JN&amp;T Restaurant</h2><p>Xuân Lộc, Đồng Nai, Việt Nam<br><a href="tel:+84564282909">+84 56 428 2909</a><br>suport.jandtsh.box@gmail.com<br><a href="https://www.google.com/maps/search/?api=1&query=Xu%C3%A2n+L%E1%BB%99c+%C4%90%E1%BB%93ng+Nai" target="_blank" rel="noopener">Xem bản đồ khu vực</a></p><p>© 2024 by dev Vwu</p></div><img src="assets/qr/facebook-qr-card.png" alt="Mã QR Facebook"></div></footer>
+
+    <!-- ============================================================ -->
+    <!-- ===== JAVASCRIPT ===== -->
+    
+
+
+<dialog id="gate"><h2>Chào mừng đến JN&amp;T</h2><p id="gateMsg">Bạn muốn gọi món tại bàn hay chỉ xem thực đơn?</p>
+<div id="gateAsk"><button class="btn" id="locate">Gọi món tại bàn</button><button class="ghost" data-view>Chỉ xem thực đơn</button></div>
+<form id="gateForm" hidden><label>Số người<input class="field" id="people" type="number" min="1" max="50" required></label><label>Số bàn<input class="field" id="table" type="number" min="1" max="99" required></label><button class="btn">Bắt đầu gọi món</button><button type="button" class="ghost" data-view>Chỉ xem thực đơn</button></form></dialog>
+<script src="js/config.js"></script><script src="js/menu.js"></script><script src="js/booking.js"></script><script src="js/table.js"></script>
+</body>
+</html>
