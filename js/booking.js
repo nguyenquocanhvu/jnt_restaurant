@@ -1,0 +1,1 @@
+document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();const b=[...new FormData(e.target)].map(([k,v])=>k+': '+v).join('\n');location.href='mailto:suport.jandtsh.box@gmail.com?subject='+encodeURIComponent('Đặt bàn')+'&body='+encodeURIComponent(b)})
